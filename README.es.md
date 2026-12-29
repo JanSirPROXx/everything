@@ -11,7 +11,7 @@
 The Everything Project es una iniciativa para reconstruir desde cero el software del mundo y publicarlo como código abierto. De Office a Slack y de Photoshop a AutoCAD, estamos creando alternativas gratuitas y de código abierto a todo el software propietario. Este es un monorrepositorio que contiene todas las aplicaciones y herramientas desarrolladas dentro del proyecto.
 
 
-[Ofimática](#ofimática) · [Colaboración](#colaboración) · [Herramientas creativas](#herramientas-creativas) · [Ingeniería](#ingeniería) · [Productividad](#productividad) · [Finanzas](#finanzas) · [Negocios](#negocios) · [Herramientas para desarrolladores](#herramientas-para-desarrolladores) · [Juegos](#juegos)
+[Ofimática](#ofimática) · [Colaboración](#colaboración) · [Herramientas creativas](#herramientas-creativas) · [Ingeniería](#ingeniería) · [Productividad](#productividad) · [Estudio](#estudio) · [Finanzas](#finanzas) · [Negocios](#negocios) · [Herramientas para desarrolladores](#herramientas-para-desarrolladores) · [Juegos](#juegos)
 
 <br>
 
@@ -93,6 +93,15 @@ npm run dev
 <tr><td width="296" valign="middle" nowrap><a href="https://wiki.puter.com/"><img src="src/wiki/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://wiki.puter.com/">Wiki</a></strong></td><td width="420" valign="middle">Notion, Confluence, Coda</td><td width="150" valign="middle" nowrap><a href="https://wiki.puter.com/">Probar</a>&nbsp;|&nbsp;<a href="src/wiki/">Código</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://tt.puter.com/"><img src="./src/time-tracking/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://tt.puter.com/">Time Tracking</a></strong></td><td width="420" valign="middle">Toggl Track, Harvest, Clockify</td><td width="150" valign="middle" nowrap><a href="https://tt.puter.com/">Probar</a>&nbsp;|&nbsp;<a href="src/time-tracking/">Código</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://survey.puter.com/"><img src="src/survey/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://survey.puter.com/">Surveys</a></strong></td><td width="420" valign="middle">SurveyMonkey, Google Forms, Typeform</td><td width="150" valign="middle" nowrap><a href="https://survey.puter.com/">Probar</a>&nbsp;|&nbsp;<a href="src/survey/">Código</a></td></tr>
+</table>
+
+<br>
+
+## Estudio
+
+<table width="100%">
+<tr><th width="296" align="left">Aplicación</th><th width="420" align="left">Alternativa a</th><th width="150" align="left">Enlaces</th></tr>
+<tr><td width="296" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft"><img src="assets/apps/notescraft-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://github.com/JanSirPROXx/NotesCraft">NotesCraft</a></strong></td><td width="420" valign="middle">Goodnotes, Notability (iPad, iPhone, Mac)</td><td width="150" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft">Código</a></td></tr>
 </table>
 
 <br>

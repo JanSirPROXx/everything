@@ -11,7 +11,7 @@
 Everything 项目致力于从零开始重建全世界的软件，并将其全部开源。从 Office 到 Slack，从 Photoshop 到 AutoCAD，我们正在为所有专有软件打造免费、开源的替代品。本仓库是一个单一代码仓库（monorepo），包含该项目开发的所有应用和工具。
 
 
-[办公](#办公) · [协作](#协作) · [创意工具](#创意工具) · [工程](#工程) · [效率](#效率) · [财务](#财务) · [商业](#商业) · [开发者工具](#开发者工具) · [游戏](#游戏)
+[办公](#办公) · [协作](#协作) · [创意工具](#创意工具) · [工程](#工程) · [效率](#效率) · [学习](#学习) · [财务](#财务) · [商业](#商业) · [开发者工具](#开发者工具) · [游戏](#游戏)
 
 <br>
 
@@ -93,6 +93,15 @@ npm run dev
 <tr><td width="296" valign="middle" nowrap><a href="https://wiki.puter.com/"><img src="src/wiki/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://wiki.puter.com/">Wiki</a></strong></td><td width="420" valign="middle">Notion, Confluence, Coda</td><td width="150" valign="middle" nowrap><a href="https://wiki.puter.com/">试用</a>&nbsp;|&nbsp;<a href="src/wiki/">源码</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://tt.puter.com/"><img src="./src/time-tracking/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://tt.puter.com/">Time Tracking</a></strong></td><td width="420" valign="middle">Toggl Track, Harvest, Clockify</td><td width="150" valign="middle" nowrap><a href="https://tt.puter.com/">试用</a>&nbsp;|&nbsp;<a href="src/time-tracking/">源码</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://survey.puter.com/"><img src="src/survey/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://survey.puter.com/">Surveys</a></strong></td><td width="420" valign="middle">SurveyMonkey, Google Forms, Typeform</td><td width="150" valign="middle" nowrap><a href="https://survey.puter.com/">试用</a>&nbsp;|&nbsp;<a href="src/survey/">源码</a></td></tr>
+</table>
+
+<br>
+
+## 学习
+
+<table width="100%">
+<tr><th width="296" align="left">应用</th><th width="420" align="left">可替代</th><th width="150" align="left">链接</th></tr>
+<tr><td width="296" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft"><img src="assets/apps/notescraft-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://github.com/JanSirPROXx/NotesCraft">NotesCraft</a></strong></td><td width="420" valign="middle">Goodnotes, Notability (iPad、iPhone、Mac)</td><td width="150" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft">源码</a></td></tr>
 </table>
 
 <br>

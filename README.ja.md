@@ -11,7 +11,7 @@
 Everything プロジェクトは、世界中のソフトウェアをゼロから作り直し、オープンソースとして公開する取り組みです。Office から Slack まで、Photoshop から AutoCAD まで、あらゆるプロプライエタリソフトウェアに代わる、無料でオープンソースのアプリを開発しています。このリポジトリは、プロジェクトで開発しているすべてのアプリケーションとツールを収めたモノレポです。
 
 
-[オフィス](#オフィス) · [コラボレーション](#コラボレーション) · [クリエイティブツール](#クリエイティブツール) · [エンジニアリング](#エンジニアリング) · [仕事効率化](#仕事効率化) · [ファイナンス](#ファイナンス) · [ビジネス](#ビジネス) · [開発者ツール](#開発者ツール) · [ゲーム](#ゲーム)
+[オフィス](#オフィス) · [コラボレーション](#コラボレーション) · [クリエイティブツール](#クリエイティブツール) · [エンジニアリング](#エンジニアリング) · [仕事効率化](#仕事効率化) · [学習](#学習) · [ファイナンス](#ファイナンス) · [ビジネス](#ビジネス) · [開発者ツール](#開発者ツール) · [ゲーム](#ゲーム)
 
 <br>
 
@@ -93,6 +93,15 @@ npm run dev
 <tr><td width="296" valign="middle" nowrap><a href="https://wiki.puter.com/"><img src="src/wiki/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://wiki.puter.com/">Wiki</a></strong></td><td width="420" valign="middle">Notion, Confluence, Coda</td><td width="150" valign="middle" nowrap><a href="https://wiki.puter.com/">試す</a>&nbsp;|&nbsp;<a href="src/wiki/">ソース</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://tt.puter.com/"><img src="./src/time-tracking/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://tt.puter.com/">Time Tracking</a></strong></td><td width="420" valign="middle">Toggl Track, Harvest, Clockify</td><td width="150" valign="middle" nowrap><a href="https://tt.puter.com/">試す</a>&nbsp;|&nbsp;<a href="src/time-tracking/">ソース</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://survey.puter.com/"><img src="src/survey/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://survey.puter.com/">Surveys</a></strong></td><td width="420" valign="middle">SurveyMonkey, Google Forms, Typeform</td><td width="150" valign="middle" nowrap><a href="https://survey.puter.com/">試す</a>&nbsp;|&nbsp;<a href="src/survey/">ソース</a></td></tr>
+</table>
+
+<br>
+
+## 学習
+
+<table width="100%">
+<tr><th width="296" align="left">アプリケーション</th><th width="420" align="left">代替対象</th><th width="150" align="left">リンク</th></tr>
+<tr><td width="296" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft"><img src="assets/apps/notescraft-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://github.com/JanSirPROXx/NotesCraft">NotesCraft</a></strong></td><td width="420" valign="middle">Goodnotes, Notability (iPad、iPhone、Mac)</td><td width="150" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft">ソース</a></td></tr>
 </table>
 
 <br>

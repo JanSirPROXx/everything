@@ -11,7 +11,7 @@
 The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository containing all the applications and tools developed under the project.
 
 
-[Office](#office) · [Collaboration](#collaboration) · [Creative Tools](#creative-tools) · [Engineering](#engineering) · [Productivity](#productivity) · [Finance](#finance) · [Business](#business) · [Developer Tools](#developer-tools) · [Games](#games)
+[Office](#office) · [Collaboration](#collaboration) · [Creative Tools](#creative-tools) · [Engineering](#engineering) · [Productivity](#productivity) · [Study](#study) · [Finance](#finance) · [Business](#business) · [Developer Tools](#developer-tools) · [Games](#games)
 
 <br>
 
@@ -93,6 +93,15 @@ npm run dev
 <tr><td width="296" valign="middle" nowrap><a href="https://wiki.puter.com/"><img src="src/wiki/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://wiki.puter.com/">Wiki</a></strong></td><td width="420" valign="middle">Notion, Confluence, Coda</td><td width="150" valign="middle" nowrap><a href="https://wiki.puter.com/">Try it</a>&nbsp;|&nbsp;<a href="src/wiki/">Source</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://tt.puter.com/"><img src="./src/time-tracking/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://tt.puter.com/">Time Tracking</a></strong></td><td width="420" valign="middle">Toggl Track, Harvest, Clockify</td><td width="150" valign="middle" nowrap><a href="https://tt.puter.com/">Try it</a>&nbsp;|&nbsp;<a href="src/time-tracking/">Source</a></td></tr>
 <tr><td width="296" valign="middle" nowrap><a href="https://survey.puter.com/"><img src="src/survey/icon-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://survey.puter.com/">Surveys</a></strong></td><td width="420" valign="middle">SurveyMonkey, Google Forms, Typeform</td><td width="150" valign="middle" nowrap><a href="https://survey.puter.com/">Try it</a>&nbsp;|&nbsp;<a href="src/survey/">Source</a></td></tr>
+</table>
+
+<br>
+
+## Study
+
+<table width="100%">
+<tr><th width="296" align="left">Application</th><th width="420" align="left">Alternative to</th><th width="150" align="left">Links</th></tr>
+<tr><td width="296" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft"><img src="assets/apps/notescraft-128.png" width="48" height="48" alt="" align="center"></a> &nbsp; <strong><a href="https://github.com/JanSirPROXx/NotesCraft">NotesCraft</a></strong></td><td width="420" valign="middle">Goodnotes, Notability (iPad, iPhone, Mac)</td><td width="150" valign="middle" nowrap><a href="https://github.com/JanSirPROXx/NotesCraft">Source</a></td></tr>
 </table>
 
 <br>
